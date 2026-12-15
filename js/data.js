@@ -38,7 +38,7 @@ h('cholpon','Abdulhamid Cho‘lpon','1897','1897–1938','Andijon','andijon','ad
  ['“Kecha va kunduz” romani','“Uyg‘onish”, “Buloqlar” she’riy to‘plamlari','Alisher Navoiy nomidagi Davlat mukofoti (1991, vafotidan so‘ng)'],true,'assets/img/cholpon.jfif'),
 h('dusmatov','Hasanboy Do‘smatov','1993','1993-yilda tug‘ilgan','Andijon','andijon','sport','Boks','Andijonlik bokschi, ikki karra Olimpiya chempioni.',
  'Hasanboy Do‘smatov 1993-yil 24-iyunda Andijonda tug‘ilgan. Yengil vazn toifalarida ringga chiqib, 2016-yil Rio-de-Janeyro va 2024-yil Parij Olimpiadalarida oltin medal qozongan.',
- ['Olimpiya chempioni (2016, 2024)','Jahon chempioni (IBA, 2023)','Osiyo o‘yinlari g‘olibi (2022-yilgi o‘yinlar)'],true,'assets/img/Hasanboy_Do‘smatov.jpg'),
+['Olimpiya chempioni (2016, 2024)','Jahon chempioni (IBA, 2023)','Osiyo o‘yinlari g‘olibi (2022-yilgi o‘yinlar)'],true,'assets/img/Hasanboy_Doʻsmatov.jpg'),
 h('temur','Amir Temur','1336','1336–1405','Shahrisabz yaqinidagi Xo‘ja Ilg‘or qishlog‘i','qashqadaryo','tarixiy','Davlat arbobi, sarkarda','Markazlashgan yirik davlat barpo etgan buyuk sarkarda.',
  'Amir Temur 1336-yil 9-aprelda Kesh (Shahrisabz) yaqinida tug‘ilgan. 1370-yilda Movarounnahr hukmdori bo‘lgan. Uning davrida Samarqand yirik madaniy markazga aylandi, Oqsaroy, Bibixonim masjidi kabi inshootlar qurildi. 1405-yil fevralida O‘tror shahrida vafot etgan.',
  ['Movarounnahrni birlashtirish','Ilm-fan, hunarmandchilik va me’morchilikka homiylik','Poytaxt Samarqandni obod qilish'],true),
